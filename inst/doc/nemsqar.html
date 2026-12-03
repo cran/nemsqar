@@ -689,11 +689,11 @@ NEMSIS data element when running the measure.</p>
 <span id="cb9-22"><a href="#cb9-22" tabindex="-1"></a><span class="co"># print the results</span></span>
 <span id="cb9-23"><a href="#cb9-23" tabindex="-1"></a>asthma_01_all</span>
 <span id="cb9-24"><a href="#cb9-24" tabindex="-1"></a><span class="co">#&gt; # A tibble: 3 × 8</span></span>
-<span id="cb9-25"><a href="#cb9-25" tabindex="-1"></a><span class="co">#&gt;   measure   pop    numerator denominator  prop prop_label lower_ci upper_ci</span></span>
-<span id="cb9-26"><a href="#cb9-26" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt;     &lt;chr&gt;      &lt;int&gt;       &lt;int&gt; &lt;dbl&gt; &lt;chr&gt;         &lt;dbl&gt;    &lt;dbl&gt;</span></span>
-<span id="cb9-27"><a href="#cb9-27" tabindex="-1"></a><span class="co">#&gt; 1 Asthma-01 Adults         0           4 0     0%           0         0.602</span></span>
-<span id="cb9-28"><a href="#cb9-28" tabindex="-1"></a><span class="co">#&gt; 2 Asthma-01 Peds           3          25 0.12  12%          0.0255    0.312</span></span>
-<span id="cb9-29"><a href="#cb9-29" tabindex="-1"></a><span class="co">#&gt; 3 Asthma-01 All            3          29 0.103 10.34%       0.0219    0.274</span></span></code></pre></div>
+<span id="cb9-25"><a href="#cb9-25" tabindex="-1"></a><span class="co">#&gt;   measure   pop    numerator denominator   prop prop_label lower_ci upper_ci</span></span>
+<span id="cb9-26"><a href="#cb9-26" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt;     &lt;chr&gt;      &lt;int&gt;       &lt;int&gt;  &lt;dbl&gt; &lt;chr&gt;         &lt;dbl&gt;    &lt;dbl&gt;</span></span>
+<span id="cb9-27"><a href="#cb9-27" tabindex="-1"></a><span class="co">#&gt; 1 Asthma-01 Adults         0           4 0      0%          0          0.602</span></span>
+<span id="cb9-28"><a href="#cb9-28" tabindex="-1"></a><span class="co">#&gt; 2 Asthma-01 Peds           1          11 0.0909 9.09%       0.00230    0.413</span></span>
+<span id="cb9-29"><a href="#cb9-29" tabindex="-1"></a><span class="co">#&gt; 3 Asthma-01 All            3          29 0.103  10.34%      0.0219     0.274</span></span></code></pre></div>
 <p>The output reflects the measure population, denominator, numerator,
 and final performance classification for each record. This structure is
 consistent across all NEMSQA measures implemented in
@@ -737,21 +737,18 @@ the only additional argument is <code>.by</code>.</p>
 <span id="cb10-24"><a href="#cb10-24" tabindex="-1"></a></span>
 <span id="cb10-25"><a href="#cb10-25" tabindex="-1"></a><span class="co"># print the results</span></span>
 <span id="cb10-26"><a href="#cb10-26" tabindex="-1"></a>asthma_01_age</span>
-<span id="cb10-27"><a href="#cb10-27" tabindex="-1"></a><span class="co">#&gt; # A tibble: 10 × 9</span></span>
-<span id="cb10-28"><a href="#cb10-28" tabindex="-1"></a><span class="co">#&gt;    Patient_Age_Units_ePa…¹ measure pop   numerator denominator   prop prop_label</span></span>
-<span id="cb10-29"><a href="#cb10-29" tabindex="-1"></a><span class="co">#&gt;    &lt;chr&gt;                   &lt;chr&gt;   &lt;chr&gt;     &lt;int&gt;       &lt;int&gt;  &lt;dbl&gt; &lt;chr&gt;     </span></span>
-<span id="cb10-30"><a href="#cb10-30" tabindex="-1"></a><span class="co">#&gt;  1 Years                   Asthma… Adul…         0           4 0      0%        </span></span>
-<span id="cb10-31"><a href="#cb10-31" tabindex="-1"></a><span class="co">#&gt;  2 Months                  Asthma… Peds          1          12 0.0833 8.33%     </span></span>
-<span id="cb10-32"><a href="#cb10-32" tabindex="-1"></a><span class="co">#&gt;  3 Minutes                 Asthma… Peds          2           9 0.222  22.22%    </span></span>
-<span id="cb10-33"><a href="#cb10-33" tabindex="-1"></a><span class="co">#&gt;  4 Hours                   Asthma… Peds          0           2 0      0%        </span></span>
-<span id="cb10-34"><a href="#cb10-34" tabindex="-1"></a><span class="co">#&gt;  5 Days                    Asthma… Peds          0           2 0      0%        </span></span>
-<span id="cb10-35"><a href="#cb10-35" tabindex="-1"></a><span class="co">#&gt;  6 Months                  Asthma… All           1          12 0.0833 8.33%     </span></span>
-<span id="cb10-36"><a href="#cb10-36" tabindex="-1"></a><span class="co">#&gt;  7 Minutes                 Asthma… All           2           9 0.222  22.22%    </span></span>
-<span id="cb10-37"><a href="#cb10-37" tabindex="-1"></a><span class="co">#&gt;  8 Hours                   Asthma… All           0           2 0      0%        </span></span>
-<span id="cb10-38"><a href="#cb10-38" tabindex="-1"></a><span class="co">#&gt;  9 Years                   Asthma… All           0           4 0      0%        </span></span>
-<span id="cb10-39"><a href="#cb10-39" tabindex="-1"></a><span class="co">#&gt; 10 Days                    Asthma… All           0           2 0      0%        </span></span>
-<span id="cb10-40"><a href="#cb10-40" tabindex="-1"></a><span class="co">#&gt; # ℹ abbreviated name: ¹​Patient_Age_Units_ePatient_16</span></span>
-<span id="cb10-41"><a href="#cb10-41" tabindex="-1"></a><span class="co">#&gt; # ℹ 2 more variables: lower_ci &lt;dbl&gt;, upper_ci &lt;dbl&gt;</span></span></code></pre></div>
+<span id="cb10-27"><a href="#cb10-27" tabindex="-1"></a><span class="co">#&gt; # A tibble: 7 × 9</span></span>
+<span id="cb10-28"><a href="#cb10-28" tabindex="-1"></a><span class="co">#&gt;   Patient_Age_Units_ePat…¹ measure pop   numerator denominator   prop prop_label</span></span>
+<span id="cb10-29"><a href="#cb10-29" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt;                    &lt;chr&gt;   &lt;chr&gt;     &lt;int&gt;       &lt;int&gt;  &lt;dbl&gt; &lt;chr&gt;     </span></span>
+<span id="cb10-30"><a href="#cb10-30" tabindex="-1"></a><span class="co">#&gt; 1 Years                    Asthma… Adul…         0           4 0      0%        </span></span>
+<span id="cb10-31"><a href="#cb10-31" tabindex="-1"></a><span class="co">#&gt; 2 Months                   Asthma… Peds          1          11 0.0909 9.09%     </span></span>
+<span id="cb10-32"><a href="#cb10-32" tabindex="-1"></a><span class="co">#&gt; 3 Months                   Asthma… All           1          12 0.0833 8.33%     </span></span>
+<span id="cb10-33"><a href="#cb10-33" tabindex="-1"></a><span class="co">#&gt; 4 Minutes                  Asthma… All           2           9 0.222  22.22%    </span></span>
+<span id="cb10-34"><a href="#cb10-34" tabindex="-1"></a><span class="co">#&gt; 5 Hours                    Asthma… All           0           2 0      0%        </span></span>
+<span id="cb10-35"><a href="#cb10-35" tabindex="-1"></a><span class="co">#&gt; 6 Years                    Asthma… All           0           4 0      0%        </span></span>
+<span id="cb10-36"><a href="#cb10-36" tabindex="-1"></a><span class="co">#&gt; 7 Days                     Asthma… All           0           2 0      0%        </span></span>
+<span id="cb10-37"><a href="#cb10-37" tabindex="-1"></a><span class="co">#&gt; # ℹ abbreviated name: ¹​Patient_Age_Units_ePatient_16</span></span>
+<span id="cb10-38"><a href="#cb10-38" tabindex="-1"></a><span class="co">#&gt; # ℹ 2 more variables: lower_ci &lt;dbl&gt;, upper_ci &lt;dbl&gt;</span></span></code></pre></div>
 <p>Grouping is optional, and can reveal differences in performance
 across patient subpopulations and can be applied to any NEMSQA measure
 using the same <code>.by</code> syntax.</p>
@@ -852,7 +849,7 @@ exclusion step defined by NEMSQA.</p>
 <span id="cb12-7"><a href="#cb12-7" tabindex="-1"></a><span class="co">#&gt; 2 Asthma cases         109</span></span>
 <span id="cb12-8"><a href="#cb12-8" tabindex="-1"></a><span class="co">#&gt; 3 Beta agonist cases  1482</span></span>
 <span id="cb12-9"><a href="#cb12-9" tabindex="-1"></a><span class="co">#&gt; 4 Adults denominator     4</span></span>
-<span id="cb12-10"><a href="#cb12-10" tabindex="-1"></a><span class="co">#&gt; 5 Peds denominator      25</span></span>
+<span id="cb12-10"><a href="#cb12-10" tabindex="-1"></a><span class="co">#&gt; 5 Peds denominator      11</span></span>
 <span id="cb12-11"><a href="#cb12-11" tabindex="-1"></a><span class="co">#&gt; 6 Initial population    29</span></span>
 <span id="cb12-12"><a href="#cb12-12" tabindex="-1"></a><span class="co">#&gt; 7 Total dataset      10000</span></span></code></pre></div>
 <p><code>filter_process</code> is typically where analysts can look
